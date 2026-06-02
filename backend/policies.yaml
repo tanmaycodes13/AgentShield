@@ -1,0 +1,8 @@
+readonly:
+  - github.list_prs
+
+admin:
+  - github.list_prs
+  - github.delete_repo
+  - aws.list_instances
+  - aws.terminate_instance
